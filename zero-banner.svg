@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+  <title id="title">c0ldw1nt3r • AppSec and DevSecOps</title>
+  <desc id="desc">A violet and crimson chess-themed banner.</desc>
+  <defs>
+    <linearGradient id="bg" x2="100%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#110b19"/><stop offset="1" stop-color="#08070f"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#a77bf6"/><stop offset="1" stop-color="#ff4267"/></linearGradient>
+    <linearGradient id="metal" x2="0%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#bca0ff"/><stop offset="1" stop-color="#4c2776"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="#a77bf6" opacity=".14"/><rect x="24" y="24" width="24" height="24" fill="#a77bf6" opacity=".14"/></pattern>
+    <clipPath id="frame"><rect x="2" y="2" width="996" height="296" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="300" fill="url(#bg)"/>
+    <path d="M651 300 802 0h198v300z" fill="#1e102e"/>
+    <path d="M651 300 802 0h198v300z" fill="url(#grid)"/>
+    <path d="M627 300 778 0M651 300 802 0" fill="none" stroke="#9e70da" opacity=".48"/>
+    <path d="M897 25h75v36m0 178v35h-75M28 61V26h75M28 239v35h75" fill="none" stroke="#b48bff" stroke-width="2" opacity=".68"/>
+    <rect x="55" y="56" width="58" height="3" rx="1.5" fill="url(#accent)"/>
+    <text x="55" y="92" fill="#d2acf9" font-family="monospace" font-size="16" letter-spacing="4">ZERO / SECURITY NOTES</text>
+    <text x="52" y="165" fill="#fff5ff" font-family="monospace" font-size="70" font-weight="700" letter-spacing="-2">c0ldw1nt3r</text>
+    <text x="57" y="216" fill="#e1ccec" font-family="monospace" font-size="22" letter-spacing="3">APPSEC  /  DEVSECOPS</text>
+    <circle cx="821" cy="155" r="95" fill="#140b20" stroke="#a77bf6" stroke-opacity=".48"/>
+    <circle cx="821" cy="155" r="82" fill="none" stroke="#ae86ff" stroke-opacity=".3" stroke-dasharray="3 7"/>
+    <path d="M747 183q-18-26-6-52m163 46q13-20 1-49" fill="none" stroke="#ff4267" stroke-width="2" opacity=".8"/>
+    <g transform="translate(769 75)">
+      <path d="M17 133h93l-11-18H32zM27 109h69c-2-26 8-53-6-76-10-15-26-22-47-21L30 0l-2 23L7 53 2 72l19 11 22-18 17 2c-2 14-16 29-33 42z"
+            fill="url(#metal)" stroke="#d4b8ff" stroke-width="2" stroke-linejoin="round"/>
+      <path d="m41 39 15 1-10 8z" fill="#ff4267"/>
+      <path d="M63 27c24 20 24 48 18 70" fill="none" stroke="#361550" stroke-width="3" opacity=".8"/>
+    </g>
+    <path d="M56 263h365" stroke="#8458ae" stroke-opacity=".4"/>
+    <circle cx="433" cy="263" r="3" fill="#ff4267"/>
+  </g>
+  <rect x="2" y="2" width="996" height="296" rx="20" fill="none" stroke="#8a56be" stroke-width="2"/>
+</svg>
