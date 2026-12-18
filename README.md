@@ -1,17 +1,20 @@
 <p align="center">
-  <img src="./zero-banner.svg" width="1000" alt="c0ldw1nt3r — AppSec и DevSecOps. Фиолетово-алый баннер с шахматным конём." />
+  <img src="./lelouch-banner.png" width="1000" alt="Лелуш на фоне шахматной доски, фиолетовый и алый свет" />
 </p>
 
-<h3 align="center">♞ Первый ход — заметить слабое место.</h3>
+<h1 align="center">c0ldw1nt3r</h1>
+<p align="center"><b>AppSec · DevSecOps</b></p>
 
-Интересуюсь **AppSec** и **DevSecOps**. Пишу утилиты на Python для проверок веб-приложений и изучаю, как находить ошибки конфигурации ещё до релиза.
+Пишу инструменты на Python для проверок веб-приложений и изучаю, как находить ошибки конфигурации до релиза.
 
-### На доске
+## Избранные проекты
 
-| Проект | Что в нём |
+| Проект | Что внутри |
 | --- | --- |
-| [HTTP Security Headers Checker](https://github.com/c0ldw1nt3r/HTTP-security-headers-checker) | Консольная утилита на Python: проверяет не только наличие HTTP-заголовков безопасности, но и их настройки. |
+| [HTTP Security Headers Checker](https://github.com/c0ldw1nt3r/HTTP-security-headers-checker) | Утилита на Python: проверяет наличие и настройки HTTP-заголовков безопасности. |
 | [НИР: проверки безопасности Flask в CI/CD](https://github.com/c0ldw1nt3r/devsecops-ci-cd-NIR/blob/main/NIR/%D0%9D%D0%98%D0%A0%D0%A1_CI_CD.docx) | Разработал статическое правило для проверки сессионных cookie. Сравнил его с Bandit и поведением Flask на восьми контрольных конфигурациях. |
 | [Модель угроз для ветеринарной клиники](https://github.com/c0ldw1nt3r/Model_Ugroz_vet_clinic) | Учебный проект по моделированию угроз. |
 
-**Инструменты:** Python · Flask · GitLab CI/CD · Docker · Bandit · OWASP ZAP
+## Инструменты
+
+<img src="./toolkit.svg" width="1000" alt="Python, Flask, GitLab CI/CD, Docker, Bandit, OWASP ZAP" />
